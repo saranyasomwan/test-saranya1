@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ล้างแอร์ Premium</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Prompt:wght@300;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="overlay"></div>
+  <div class="hero-content">
+    <h1>ล้างแอร์บ้านแบบ Premium</h1>
+    <p>
+      ล้างแอร์สะอาดลึกถึงข้างใน มั่นใจด้วยมาตรฐานช่างมืออาชีพ<br>
+      รับประกันงาน 30 วัน
+    </p>
+
+    <!-- CTA -->
+    <div class="cta-group">
+      <a href="#booking" class="btn primary">จองคิววันนี้</a>
+
+      <!-- ✅ เพิ่ม Tracking LINE -->
+      <a href="https://line.me/R/ti/p/@YOUR_LINE_ID"
+         class="btn line"
+         onclick="trackLine()">
+        แอดไลน์เช็กราคา
+      </a>
+    </div>
+
+    <p class="sub-text">
+      ✔ ช่างเข้าได้ภายใน 24 ชม. | ✔ รับประกัน 30 วัน
+    </p>
+  </div>
+</section>
+
+<!-- TRUST -->
+<section class="section">
+  <h2>ทำไมต้องเลือกเรา</h2>
+  <div class="card">💧 ล้างลึก ฆ่าเชื้อ</div>
+  <div class="card">👨‍🔧 ช่างมืออาชีพผ่านการตรวจประวัติ</div>
+  <div class="card">⏱ ตรงต่อเวลา ไม่ทิ้งงาน</div>
+</section>
+
+<!-- REVIEW -->
+<section class="review">
+  <h2>เสียงจากลูกค้าของเรา</h2>
+
+  <div class="review-card">
+    ⭐⭐⭐⭐⭐  
+    <p>"แอร์เย็นขึ้นทันที กลิ่นหายเลย ช่างสุภาพมาก"</p>
+    <small>- คุณสมชาย</small>
+  </div>
+
+  <div class="review-card">
+    ⭐⭐⭐⭐⭐  
+    <p>"บริการดีมาก มาตรงเวลา แนะนำเลย"</p>
+    <small>- คุณแอน</small>
+  </div>
+
+</section> <!-- ❗ แก้ bug: ปิด section -->
+
+<!-- FORM -->
+<section class="section" id="booking">
+  <h2>จองคิวล้างแอร์</h2>
+
+  <input id="name" placeholder="ชื่อ">
+  <input id="phone" placeholder="เบอร์โทร">
+
+  <!-- ✅ Tracking ปุ่มจอง -->
+  <button onclick="submitForm()">จองคิวตอนนี้</button>
+</section>
+
+<!-- FLOATING LINE -->
+<a href="https://line.me/R/ti/p/@YOUR_LINE_ID"
+   class="floating-line"
+   onclick="trackLine()">
+  💬 แอดไลน์
+</a>
+
+<script src="script.js"></script>
+</body>
+</html>
